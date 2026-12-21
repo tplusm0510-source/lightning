@@ -66,4 +66,3 @@ jobs:
       version: ${{ needs.check-version.outputs.version }}
       dist-location: ${{ github.event.inputs.dist-location }}
     secrets: inherit
-

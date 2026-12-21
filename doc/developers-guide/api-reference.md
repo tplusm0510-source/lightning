@@ -7,4 +7,3 @@ content:
 privacy:
   view: public
 ---
-

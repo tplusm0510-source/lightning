@@ -174,4 +174,3 @@ void db_datastore_update(struct db *db, const char **key, const u8 *data)
 	db_bind_datastore_key(stmt, key);
 	db_exec_prepared_v2(take(stmt));
 }
-

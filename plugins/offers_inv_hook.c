@@ -372,4 +372,3 @@ struct command_result *handle_invoice(struct command *cmd,
 	json_add_sha256(req->js, "invreq_id", &inv->invreq_id);
 	return send_outreq(req);
 }
-

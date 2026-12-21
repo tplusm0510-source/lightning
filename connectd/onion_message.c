@@ -189,5 +189,3 @@ void inject_onionmsg_req(struct daemon *daemon, const u8 *msg)
 	daemon_conn_send(daemon->master,
 			 take(towire_connectd_inject_onionmsg_reply(NULL, err ? err : "")));
 }
-
-

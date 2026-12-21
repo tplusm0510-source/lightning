@@ -177,4 +177,3 @@ const char *is_peer_error(const tal_t *ctx, const u8 *msg)
 	/* connectd demuxes, so we only see it if channel_id is ours. */
 	return sanitize_error(ctx, msg, NULL);
 }
-

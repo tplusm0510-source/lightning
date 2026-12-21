@@ -108,4 +108,3 @@ int main(int argc, char *argv[])
 		printf("Signature claims to be from address %s\n", addr);
 	return 0;
 }
-

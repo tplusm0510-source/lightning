@@ -63,4 +63,3 @@ json_to_blinded_path(const tal_t *ctx, const char *buffer, const jsmntok_t *tok)
 
 	return rpath;
 }
-

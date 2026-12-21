@@ -4,4 +4,3 @@ slug: advanced-setup
 privacy:
   view: public
 ---
-

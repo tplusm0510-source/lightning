@@ -1006,7 +1006,7 @@ Note: You should always set `allow-deprecated-apis=false` to test for changes.
 ## [25.09.2] - 2025-11-04: "Hot Wallet Guardian III"
 
 `Bookkeeper` and `xpay` users: please upgrade!
-This point release includes fixes for `xpay`, `bookkeeper` and optimizations for large nodes using `bookkeeper`. 
+This point release includes fixes for `xpay`, `bookkeeper` and optimizations for large nodes using `bookkeeper`.
 
 ### Changed
 
@@ -1035,7 +1035,7 @@ This point release includes fixes for `xpay`, `bookkeeper` and optimizations for
 [#8636]: https://github.com/ElementsProject/lightning/pull/8636
 [#8639]: https://github.com/ElementsProject/lightning/pull/8639
 [#8642]: https://github.com/ElementsProject/lightning/pull/8642
-[#8649]: https://github.com/ElementsProject/lightning/pull/8649 
+[#8649]: https://github.com/ElementsProject/lightning/pull/8649
 [#8657]: https://github.com/ElementsProject/lightning/pull/8657
 [25.09.2]: https://github.com/ElementsProject/lightning/releases/tag/v25.09.2
 

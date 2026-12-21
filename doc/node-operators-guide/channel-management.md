@@ -7,4 +7,3 @@ content:
 privacy:
   view: anyone_with_link
 ---
-

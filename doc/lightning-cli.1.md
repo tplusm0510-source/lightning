@@ -106,11 +106,11 @@ ARGUMENTS
 ---------
 
 Arguments may be provided positionally or using *key*=*value* after the
-command name, based on either **-o** or **-k** option. When using **-k** 
-consider prefixing all arguments of the command with their respective keyword, 
-this is to avoid having lightningd interpret the position of an argument. 
+command name, based on either **-o** or **-k** option. When using **-k**
+consider prefixing all arguments of the command with their respective keyword,
+this is to avoid having lightningd interpret the position of an argument.
 
-Arguments may be integer numbers (composed entirely of digits), floating-point 
+Arguments may be integer numbers (composed entirely of digits), floating-point
 numbers (has a radix point but otherwise composed of digits), *true*, *false*,
 or *null*. Arguments which begin with *`{`*, *`[`* or *`"`* are also considered
 raw JSON and are passed through.  Other arguments are treated as strings.
@@ -159,4 +159,3 @@ COPYING
 
 Note: the modules in the ccan/ directory have their own licenses, but
 the rest of the code is covered by the BSD-style MIT license.
-

@@ -592,4 +592,3 @@ static const struct json_command disableinvoicerequest_command = {
 	json_disableinvoicerequest,
 };
 AUTODATA(json_command, &disableinvoicerequest_command);
-

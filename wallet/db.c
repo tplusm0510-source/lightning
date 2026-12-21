@@ -1118,4 +1118,3 @@ void migrate_fix_payments_faildetail_type(struct lightningd *ld UNUSED,
 
 	tal_free(stmt);
 }
-

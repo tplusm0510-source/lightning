@@ -131,4 +131,3 @@ extern const char bech32_charset[32];
 extern const int8_t bech32_charset_rev[128];
 
 #endif /* LIGHTNING_COMMON_BECH32_H */
-

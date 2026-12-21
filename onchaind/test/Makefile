@@ -28,4 +28,3 @@ onchaind/test/run-grind_feerate-bug:		\
 $(ONCHAIND_TEST_OBJS): $(ONCHAIND_HEADERS) $(ONCHAIND_SRC) onchaind/test/Makefile
 
 onchaind-tests: $(ONCHAIND_TEST_PROGRAMS:%=unittest/%)
-

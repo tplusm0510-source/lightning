@@ -1859,4 +1859,3 @@ struct flow **minflow(const tal_t *ctx, struct gossmap *gossmap,
 	tal_free(this_ctx);
 	return tal_free(best_flow_paths);
 }
-

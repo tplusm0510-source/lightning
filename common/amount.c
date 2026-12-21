@@ -787,4 +787,3 @@ void towire_amount_sat(u8 **pptr, const struct amount_sat sat)
 {
 	towire_u64(pptr, sat.satoshis);
 }
-

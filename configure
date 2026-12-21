@@ -253,7 +253,7 @@ have_function_sections()
     # This gets removed automatically on exit!
     TMPCFILE=$CONFIG_VAR_FILE.$$.c
     TMPOBJFILE=$CONFIG_VAR_FILE.$$.o
-    
+
     # Needs a main().  Without one the link fails -- "undefined reference to
     # `main'" -- on every platform, not just a fully static one against musl's
     # crt1.o, so the probe answered "no" however capable the toolchain was.

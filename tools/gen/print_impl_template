@@ -28,7 +28,7 @@ bool print${options.enum_name}_message(const u8 *msg)
 }
 % endif
 
-## 'component' for 'truncate check 
+## 'component' for 'truncate check
 <%def name="truncate_check()">
 	if (!*cursor) {
 		printf("**TRUNCATED**\n");
@@ -40,7 +40,7 @@ bool print${options.enum_name}_message(const u8 *msg)
 % for f in fields:
     % if f.len_field_of:
 	${f.type_obj.type_name()} ${f.name} = fromwire_${f.type_obj.name}(cursor, plen);${truncate_check()} <% continue %> \
-    % endif	
+    % endif
 	printf("${f.name}=");
     % if f.type_obj.is_tlv():
 	printwire_${f.type_obj.tlv.name}(tal_fmt(NULL, "%s.${f.name}", fieldname), cursor, plen);
@@ -125,5 +125,5 @@ const struct tlv_print${options.enum_name}_byname tlvs_print${options.enum_name}
     % for tlv in tlvs.values():
 	{ "${tlv.name}", printwire_${tlv.name} },
     % endfor
-	{ NULL, NULL }        
+	{ NULL, NULL }
 };

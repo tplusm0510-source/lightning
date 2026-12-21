@@ -60,4 +60,3 @@ int main(int argc, char *argv[])
 	common_shutdown();
 	return 0;
 }
-

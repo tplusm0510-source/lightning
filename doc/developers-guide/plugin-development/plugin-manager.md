@@ -16,8 +16,8 @@ To make your plugin compatible with reckless install:
 - Additional repository sources may be added with `reckless source add https://my.repo.url/here` however https://github.com/lightningd/plugins is included by default. Consider adding your plugin lightningd/plugins to make installation simpler.
 - If your plugin is located in a subdirectory of your repo with a different name than your plugin, it will likely be overlooked.
 
-> 📘 
-> 
-> As reckless needs to know how to handle and install the dependencies of a plugin, current version only supports python plugins. We are working on a broader support, e.g., for javascript, golang and other popular programming languages. 
-> 
+> 📘
+>
+> As reckless needs to know how to handle and install the dependencies of a plugin, current version only supports python plugins. We are working on a broader support, e.g., for javascript, golang and other popular programming languages.
+>
 > Stay tuned and tell us what languages you need support for, and what features you're missing.
