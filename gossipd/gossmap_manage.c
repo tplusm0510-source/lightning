@@ -1968,4 +1968,3 @@ void gossmap_manage_handle_dev_compact_store(struct gossmap_manage *gm, const u8
 				 take(towire_gossipd_dev_compact_store_reply(NULL,
 									     "Already compacting")));
 }
-

@@ -45,7 +45,7 @@ else
   echo "🧀 It's like cheese - it needs time to mature! Wait for $DAYS_REMAINING more day(s)..."
   read -p "❓ But hey, it's your rodeo. Still want to promote it to stable? (y/n): " -n 1 -r
   echo ""
-  
+
   if [[ $REPLY =~ ^[Yy]$ ]]; then
     echo "🤠 Living dangerously, I see! Alright, throwing caution to the wind..."
     echo "🚀 Strapping rockets to this latest image and sending it to stable anyway!"

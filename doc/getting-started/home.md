@@ -230,4 +230,3 @@ privacy:
     </div>
   </a>
 </div>
-

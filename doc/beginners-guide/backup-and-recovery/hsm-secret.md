@@ -38,7 +38,7 @@ The command will prompt you interactively in the command line:
 1. Enter your BIP39 mnemonic phrase (12 words, separated by spaces)
 2. Enter an optional passphrase (you can press Enter to skip adding a passphrase)
 
-The passphrase provides additional security by adding entropy to the seed derivation process according to BIP39. 
+The passphrase provides additional security by adding entropy to the seed derivation process according to BIP39.
 
 You can regenerate the same `hsm_secret` file using the same BIP39 words and passphrase, which you can back up on paper. **Important:** If you use a passphrase, you must back it up separately along with your mnemonic, as both are required to recover your funds.
 
@@ -65,7 +65,7 @@ For nodes created before v25.12, the `hsm_secret` was stored as a 32-byte binary
 
 You can encrypt a legacy `hsm_secret` content (which is used to derive the HD wallet's master key):
 - either by passing the `--hsm-passphrase` startup argument (this replaced the deprecated `--encrypted-hsm` option in v25.12)
-- or by using the `encrypt` method from `/tools/lightning-hsmtool`. 
+- or by using the `encrypt` method from `/tools/lightning-hsmtool`.
 
 If you encrypt your legacy `hsm_secret`, you will have to pass the `--hsm-passphrase` startup option to `lightningd`. Once your `hsm_secret` is encrypted, you **will not** be able to access your funds without your password, so please beware with your password management. Also, beware of not feeling too safe with an encrypted `hsm_secret`: unlike for `bitcoind` where the wallet encryption can restrict the usage of some RPC command, `lightningd` always needs to access keys from the wallet which is thus **not locked** (yet), even with an encrypted BIP32 master seed.
 

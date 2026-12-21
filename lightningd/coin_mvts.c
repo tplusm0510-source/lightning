@@ -470,4 +470,3 @@ static const struct json_command injectutxospend_command = {
 	json_injectutxospend,
 };
 AUTODATA(json_command, &injectutxospend_command);
-

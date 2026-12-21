@@ -346,4 +346,3 @@ void validate_initial_commitment_signature(int hsm_fd,
 			      "Reading validate_commitment_tx reply: %s",
 			      tal_hex(tmpctx, msg));
 }
-

@@ -40,4 +40,3 @@ void run_child(const struct gossmap *gossmap,
 	       int reply_fd) NORETURN;
 
 #endif /* LIGHTNING_PLUGINS_ASKRENE_CHILD_CHILD_H */
-

@@ -90,4 +90,3 @@ void run(const u8 *data, size_t size)
 	test_split_update(num_splits, &expected, data, size);
 	test_vs_openssl(&expected, data, size);
 }
-

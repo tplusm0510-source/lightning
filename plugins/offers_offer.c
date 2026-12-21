@@ -780,4 +780,3 @@ struct command_result *json_invoicerequest(struct command *cmd,
 
 	return call_createinvoicerequest(cmd, invreq, *single_use, label);
 }
-

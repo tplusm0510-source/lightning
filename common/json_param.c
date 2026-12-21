@@ -1179,4 +1179,3 @@ struct command_result *param_pubkey(struct command *cmd, const char *name,
 	return command_fail_badparam(cmd, name, buffer, tok,
 				     "should be a compressed pubkey");
 }
-

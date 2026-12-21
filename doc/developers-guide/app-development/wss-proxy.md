@@ -14,8 +14,8 @@ The plugin is built-in with Core Lightning.
 
 ## Configuration
 
-> 🚧 
-> 
+> 🚧
+>
 > Note: The wss-proxy plugin expects CLN to be listening on a websocket.
 >
 > In other words, CLN config option `bind-addr` starting with `ws` (`bind-addr=ws:...`)

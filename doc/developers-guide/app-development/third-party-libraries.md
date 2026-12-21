@@ -7,10 +7,10 @@ privacy:
 
 ## GraphQL
 
-[c-lightning-graphql](https://github.com/nettijoe96/c-lightning-graphql) exposes the Core Lightning API over GraphQL. 
+[c-lightning-graphql](https://github.com/nettijoe96/c-lightning-graphql) exposes the Core Lightning API over GraphQL.
 
-> 🚧 
-> 
+> 🚧
+>
 > Note: It has not been maintained actively and should be used with caution.
 
 ## JSON over HTTPS

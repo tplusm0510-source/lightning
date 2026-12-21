@@ -4,7 +4,7 @@ reckless -- Issue a command to the reckless plugin manager utility
 SYNOPSIS
 --------
 
-**reckless** *command* *target/subcommand* [*target*] 
+**reckless** *command* *target/subcommand* [*target*]
 
 DESCRIPTION
 -----------
@@ -52,7 +52,7 @@ EXAMPLES
 --------
 
 
-**Example 1**: 
+**Example 1**:
 
 Request:
 ```shell
@@ -86,7 +86,7 @@ Response:
 }
 ```
 
-**Example 2**: 
+**Example 2**:
 
 Request:
 ```shell

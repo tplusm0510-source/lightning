@@ -24,17 +24,17 @@ Core Lightning has an internal bitcoin wallet and you can backup three main comp
 
 
 > 📘 Who should do this:
-> 
+>
 > Everyone.
 
 
-> 🚧 
-> 
+> 🚧
+>
 > Recovery of the `hsm_secret` is sufficient to recover any onchain funds.
-> 
+>
 > Recovery of the `hsm_secret` is necessary, but insufficient, to recover any in-channel funds.  
 >
-> The `hsm_secret` is highly confidential, and its loss could lead to the theft of your funds. Therefore, it is crucial to ensure that 
+> The `hsm_secret` is highly confidential, and its loss could lead to the theft of your funds. Therefore, it is crucial to ensure that
 it is kept in a secure location.
 
 
@@ -148,16 +148,16 @@ chmod 0400 hsm_secret
 
 
 > 📘 Who should do this:
-> 
+>
 > Those who already have at least one channel.
 
 
-> 🚧 
+> 🚧
 >
-> It's important to note that static channel recovery requires cooperation with peers and should only be used as a last resort to retrieve coins that are stuck in a channel. 
+> It's important to note that static channel recovery requires cooperation with peers and should only be used as a last resort to retrieve coins that are stuck in a channel.
 
 
-This feature allows users to get the static channel backup in the form of `emergency.recover` file located in the `$LIGHTNINGDIR`. 
+This feature allows users to get the static channel backup in the form of `emergency.recover` file located in the `$LIGHTNINGDIR`.
 
 This file gets updated each time you open a new channel. Therefore, it's recommended that you backup this file whenever a new channel is opened.
 
@@ -166,18 +166,18 @@ This file gets updated each time you open a new channel. Therefore, it's recomme
 
 
 > 📘 Who should do this:
-> 
+>
 > Casual users.
 
 
-> 🚧 
+> 🚧
 >
-> Snapshot-style backups of the lightningd database is **discouraged**, as _any_ loss of state may result in permanent loss of funds. 
+> Snapshot-style backups of the lightningd database is **discouraged**, as _any_ loss of state may result in permanent loss of funds.
 >
 > See the  [penalty mechanism](https://github.com/lightning/bolts/blob/master/05-onchain.md#revoked-transaction-close-handling) for more information on why any amount of state-loss results in fund loss.
 
 
-lightningd also stores detailed information of funds locked in Lightning Network channels in a database. This database is required for on-going channel updates as well as channel closure. There is no single-seed backup for funds locked in channels. 
+lightningd also stores detailed information of funds locked in Lightning Network channels in a database. This database is required for on-going channel updates as well as channel closure. There is no single-seed backup for funds locked in channels.
 
 Real-time database replication is the recommended approach to backing up node data. Tools for replication are currently in active development, using the db write plugin hook.
 

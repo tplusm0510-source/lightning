@@ -272,4 +272,3 @@ void run_child(const struct gossmap *gossmap,
 		abort();
 	exit(0);
 }
-

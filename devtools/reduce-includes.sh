@@ -3,7 +3,7 @@
 if [ $# -lt 1 ]; then
     echo "Usage: $0 <cfilepath>...; removes #includes one at a time and checks compile" >&2
     exit 1
-fi    
+fi
 
 CCMD=$(make show-flags | sed -n 's/CC://p')
 for file; do

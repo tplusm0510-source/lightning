@@ -26,7 +26,7 @@ tasks:
       - uv run make cln-grpc/proto/node.proto
       - uv run make default -j {{ .PYTEST_PAR }}
       - uv run pytest --color=yes --force-flaky -vvv -n {{ .PYTEST_PAR }} tests {{ .CLI_ARGS }}
-      
+
   clean:
     cmds:
       - poetry run make distclean
@@ -35,7 +35,7 @@ tasks:
   tester-docker-image:
     cmds:
       - docker build --build-arg DOCKER_USER=$(whoami) --build-arg UID=$(id -u) --build-arg GID=$(id -g) --network=host -t cln-tester - <contrib/docker/Dockerfile.tester
-      
+
   isotest:
     dir: '.'
     deps:
@@ -47,7 +47,7 @@ tasks:
     cmds:
       - sudo apt-get update -q
       - sudo apt-get install -y clang jq libsqlite3-dev libpq-dev systemtap-sdt-dev autoconf libtool zlib1g-dev libsodium-dev gettext git
-      
+
   in-docker-init:
     # pre-flight tasks, independent of the source code.
     dir: '/'

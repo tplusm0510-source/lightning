@@ -125,23 +125,23 @@ key "nakamoto2008bitcoin"
 
 \end_inset
 
- allows the transfer of value between peers using 
+ allows the transfer of value between peers using
 \emph on
 transactions.
 
 \emph default
- Each bitcoin transaction consists of one or more 
+ Each bitcoin transaction consists of one or more
 \emph on
 outputs
 \emph default
  (typically specifying the hash of the recipient's key), and one or more
- 
+
 \emph on
 inputs
 \emph default
  (typically containing the recipient's key and a signature of the transaction).
  Thus one transfers value to another peer by creating a transaction which
- 
+
 \emph on
 spends
 \emph default
@@ -153,7 +153,7 @@ spends
 While such cryptographic transfer of value is near-instantaneous, ensuring
  that the transaction has been included in the consensus of the shared ledger
  (aka.
- 
+
 \emph on
 blockchain
 \emph default
@@ -173,7 +173,7 @@ Previous Work
 \end_layout
 
 \begin_layout Standard
-To work around the bitcoin network's delays and fees, several forms of 
+To work around the bitcoin network's delays and fees, several forms of
 \emph on
 off-chain
 \emph default
@@ -190,7 +190,7 @@ The Lightning Network paper proposed a solution, but at the cost of introducing
 status collapsed
 
 \begin_layout Plain Layout
-Schnorr signatures offer faster batch validation, according to 
+Schnorr signatures offer faster batch validation, according to
 https://elementsproject.org/elements/schnorr-signatures/
 \end_layout
 
@@ -215,7 +215,7 @@ Payment Channels
 \end_layout
 
 \begin_layout Standard
-The concept of 
+The concept of
 \emph on
 payment channels
 \emph default
@@ -233,11 +233,11 @@ key "BitcoinChannels"
 \end_layout
 
 \begin_layout Enumerate
-A creates an 
+A creates an
 \emph on
 anchor
 \emph default
- transaction to 
+ transaction to
 \emph on
 open the channel
 \emph default
@@ -260,7 +260,7 @@ A sends the transaction ID of the anchor, which output to spend, and the
 \end_layout
 
 \begin_layout Enumerate
-B signs a 
+B signs a
 \begin_inset Quotes eld
 \end_inset
 
@@ -281,7 +281,7 @@ outputs the $1 to an address controlled by A, and
 \end_layout
 
 \begin_layout Enumerate
-can only be spent in 24 hours (using the 
+can only be spent in 24 hours (using the
 \emph on
 locktime
 \emph default
@@ -299,9 +299,9 @@ A broadcasts the anchor transaction, knowing she can get the funds back
 \end_layout
 
 \begin_layout Standard
-A can now pay B 1 cent by signing a new 
+A can now pay B 1 cent by signing a new
 \emph on
-commitment 
+commitment
 \emph default
 transaction to send to B, which spends the anchor output and has two outputs:
  one pays A 99c, and the other pays B 1 cent.
@@ -317,7 +317,7 @@ updating the commitment
 \end_layout
 
 \begin_layout Standard
-At any point, B can 
+At any point, B can
 \begin_inset Quotes eld
 \end_inset
 
@@ -384,7 +384,7 @@ key "BIP62"
 
  is proposed to prevent non-signing parties from being able to malleate
  transactions.
- 
+
 \end_layout
 
 \begin_layout Subsection
@@ -393,22 +393,22 @@ Generalized Payment Channels Using Revocable Transactions
 
 \begin_layout Standard
 The Lightning network introduced generalized, bi-directional payment channels,
- referred to here as 
+ referred to here as
 \emph on
 Poon-Dryja channels
 \emph default
 .
  These use a mutual anchor, which both create to provide the channel funding,
- and a symmetrical 
+ and a symmetrical
 \emph on
 pair
 \emph default
  of updatable commitment
 \emph on
- 
+
 \emph default
 transactions rather than the single transaction used in the one-way channel
- case, as shown in figure 
+ case, as shown in figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Figure-1-from"
@@ -480,7 +480,7 @@ As before, each commitment transaction contains two outputs, one for A and
  one for B; but A's commitment transaction output to itself is encumbered
  by an additional restriction (as is B's output to itself).
  Instead of paying A directly, A's output needs both A and B's signature.
- B provides such a signature, but on a 
+ B provides such a signature, but on a
 \begin_inset Quotes eld
 \end_inset
 
@@ -495,7 +495,7 @@ commitment refund
 
 \begin_layout Standard
 This delay encumbering the output is what makes the commitment transaction
- 
+
 \emph on
 revocable;
 \emph default
@@ -517,10 +517,10 @@ Hashed Timelock Contracts (HTLCs)
 \begin_layout Standard
 The Lightning Network paper used a set of 4 transactions to implement a
 \emph on
- hashed timelock contract, 
+ hashed timelock contract,
 \emph default
 which guarantees payment of a given amount on presentation of a secret value
- 
+
 \emph on
 R
 \emph default
@@ -531,7 +531,7 @@ R
 \end_layout
 
 \begin_layout Standard
-This arrangement for one side of a single node is shown in figure 
+This arrangement for one side of a single node is shown in figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Figure-2-from"
@@ -612,7 +612,7 @@ key "BIP65"
 
  proposes an OP_CHECKLOCKTIMEVERIFY which allows an output to specify the
  minimum time at which it can be spent.
- With this enhancement, we no longer need a separate 
+ With this enhancement, we no longer need a separate
 \begin_inset Quotes eld
 \end_inset
 
@@ -652,7 +652,7 @@ The Poon-Dryja channel uses a 40 day locktime, because transaction locktime
 
 \begin_layout Standard
 BIP112[#BIP112] proposes OP_CHECKSEQUENCEVERIFY, an opcode which allows
- an output to specify a minimum 
+ an output to specify a minimum
 \emph on
 relative
 \emph default
@@ -711,7 +711,7 @@ A's signature and OP_CHECKSEQUENCEVERIFY <1 day>
 
 \begin_layout Standard
 This can be expressed fairly easily in bitcoin's script-based scripting
- language, as annotated in 
+ language, as annotated in
 \begin_inset CommandInset ref
 LatexCommand nameref
 reference "sub:Commitment-Outputs-For"
@@ -719,7 +719,7 @@ reference "sub:Commitment-Outputs-For"
 \end_inset
 
 .
- The final pair of commitment transaction outputs is shown in Figure 
+ The final pair of commitment transaction outputs is shown in Figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Commitment-Transaction-Outputs"
@@ -852,7 +852,7 @@ For each direction the HTLC could transfer funds, there are two scripts
  be delayed, to give the other side an opportunity to take the funds in
  case of revocation.
  This is shown (omitting the HTLC to-self delays, which depend on the orientatio
-n of payer/payee with respect to A and B) in figure 
+n of payer/payee with respect to A and B) in figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:HTLC-Using-Revocation"
@@ -904,7 +904,7 @@ name "fig:HTLC-Using-Revocation"
 \end_layout
 
 \begin_layout Standard
-The scripts for this can be found in 
+The scripts for this can be found in
 \begin_inset CommandInset ref
 LatexCommand nameref
 reference "sec:Appendix-A:-Scripts"
@@ -943,7 +943,7 @@ Acknowlegments
 \begin_layout Standard
 Thanks to mmeijeri on Reddit's r/Bitcoin for pointing out a flaw in escape
  transactions reusing the same A and B keys as the commitment transaction
- in 
+ in
 \begin_inset CommandInset ref
 LatexCommand nameref
 reference "sec:Appendix-B:-Dual"
@@ -1002,7 +1002,7 @@ All outputs are expressed as pay-to-scripthash outputs, where the redeeming
  if we want to pay to A if a preimage is supplied and B if no preimage is
  supplied, we expect the input scriptsig to provide two arguments in both
  cases (generally a zero in the second case).
- This saves an extra test (of form 
+ This saves an extra test (of form
 \begin_inset Quotes eld
 \end_inset
 
@@ -1137,7 +1137,7 @@ Commitment Transaction Output Redeemscripts
 
 \begin_layout Standard
 One output pays B's funds to B as normal (eg.
- pay to scripthash 
+ pay to scripthash
 \begin_inset Quotes eld
 \end_inset
 
@@ -1244,7 +1244,7 @@ Hash Locked Transaction Commitments
 \end_layout
 
 \begin_layout Standard
-There are two styles of commitment transaction outputs for HTLCs: a 
+There are two styles of commitment transaction outputs for HTLCs: a
 \begin_inset Quotes eld
 \end_inset
 
@@ -1252,7 +1252,7 @@ sender
 \begin_inset Quotes erd
 \end_inset
 
- and 
+ and
 \begin_inset Quotes eld
 \end_inset
 
@@ -1539,7 +1539,7 @@ Separate Anchor Transactions
 To avoid the problem of needing all anchor signatures to derive the anchor
  transaction ID to create the commitment transaction input, we split the
  anchor into two transactions; thus A knows its anchor transaction ID, and
- B knows its anchor transaction ID as shown in Figure 
+ B knows its anchor transaction ID as shown in Figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Simplistic-Dual-Anchor"
@@ -1597,12 +1597,12 @@ This form allows A and B to create commitment transactions which spends
 \end_layout
 
 \begin_layout Standard
-Thus we introduce an 
+Thus we introduce an
 \emph on
 escape
 \emph default
  transaction, which lets us regain our anchor funds in that case, as shown
- in Figure 
+ in Figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Dual-Anchor2"
@@ -1656,7 +1656,7 @@ However, this escape transaction would let either side remove its funds
  Thus, after the commitment transactions have been established, we want
  to revoke the escape transactions.
  We can do the same way we did for the commitment transaction revocation;
- by placing restrictions on the 
+ by placing restrictions on the
 \begin_inset Quotes eld
 \end_inset
 
@@ -1667,7 +1667,7 @@ to-me
  output.
  In particular, adding a delay if paying back to the anchor owner, and allowing
  it to be spent by the other party immediately if they possess the revocation
- preimage, as shown in Figure 
+ preimage, as shown in Figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Anchor-revoc-escape"
@@ -1741,7 +1741,7 @@ key "nolan_alt"
 .
  The anchor transaction is modified to either require both signatures (for
  the commitment transaction), or both signatures and the secret (for the
- escape transaction), as shown in Figure 
+ escape transaction), as shown in Figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Secret-Revelation-by"
@@ -1796,14 +1796,14 @@ name "fig:Secret-Revelation-by"
 \end_layout
 
 \begin_layout Standard
-That revealed secret can be used with the other alternative: the 
+That revealed secret can be used with the other alternative: the
 \emph on
 fast escape transaction.
 
 \emph default
  This reveals the secret just like the escape transaction, but its output
  is immediately usable if one knows the other side's secret.
- This is shown in Figure 
+ This is shown in Figure
 \begin_inset CommandInset ref
 LatexCommand ref
 reference "fig:Final-Dual-Anchor"
@@ -1866,7 +1866,7 @@ name "fig:Final-Dual-Anchor"
 \end_layout
 
 \begin_layout Standard
-The final scripts are shown in 
+The final scripts are shown in
 \begin_inset CommandInset ref
 LatexCommand nameref
 reference "sec:Appendix-A:-Scripts"

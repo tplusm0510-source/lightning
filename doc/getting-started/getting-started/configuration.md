@@ -14,8 +14,8 @@ To use a configuration file, create a file named `config` within your top-level 
 
 When `lightningd` starts up it usually reads a general configuration file (default: `$HOME/.lightning/config`) then a network-specific configuration file (default: `$HOME/.lightning/testnet/config`).  This can be changed using `--conf` and `--lightning-dir`.
 
-> 📘 
-> 
+> 📘
+>
 > General configuration files are processed first, then network-specific ones, then command line options: later options override earlier ones except _addr_ options and _log-level_ with subsystems, which accumulate.
 
 `include` followed by a filename includes another configuration file at that point, relative to the current configuration file.

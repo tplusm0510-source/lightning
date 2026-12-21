@@ -34,7 +34,7 @@
 //!         .option(DEFAULT_STRING_OPTION)
 //!         .configure()
 //!         .await?;
-//!     
+//!
 //!     let configured_plugin :ConfiguredPlugin<(),_,_> = match configured_plugin {
 //!         Some(plugin) => plugin,
 //!         None => return Ok(())       // Core Lightning was started with --help

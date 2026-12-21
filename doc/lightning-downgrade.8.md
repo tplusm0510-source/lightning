@@ -70,7 +70,7 @@ OPTIONS
 * **wallet**=*DSN*
 
   Identify the location of the wallet.  See lightningd-config(5) for details.
-  
+
 * **--help**/**-h**
 
   Pretty-print summary of options to standard output and exit.  The format can

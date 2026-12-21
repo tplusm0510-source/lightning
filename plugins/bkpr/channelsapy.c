@@ -384,4 +384,3 @@ void json_add_channel_apy(struct json_stream *res,
 
 	json_object_end(res);
 }
-

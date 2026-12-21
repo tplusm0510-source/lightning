@@ -612,4 +612,3 @@ void maybe_closeout_external_deposits(struct command *cmd,
 		add_blockheight(cmd, bkpr, &outp.txid, blockheight);
 	}
 }
-

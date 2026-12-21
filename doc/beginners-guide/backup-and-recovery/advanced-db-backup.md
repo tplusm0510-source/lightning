@@ -12,13 +12,13 @@ To recover in-channel funds, you need to use one or more of the backup strategie
 ## SQLITE3 `--wallet=${main}:${backup}` And Remote NFS Mount
 
 > 📘 Who should do this:
-> 
+>
 > Casual users.
 
-> 🚧 
-> 
+> 🚧
+>
 > This technique is only supported after the version v0.10.2 (not included) or later.
-> 
+>
 > On earlier versions, the `:` character is not special and will be considered part of the path of the database file.
 
 When using the SQLITE3 backend (the default), you can specify a second database file to replicate to, by separating the second file with a single `:` character in the `--wallet` option, after the main database filename.
@@ -59,8 +59,8 @@ At the minimum, set the backup to a different storage device.
 
 This is no better than just using RAID-1 (and the RAID-1 will probably be faster) but this is easier to set up — just plug in a commodity USB flash disk (with metal casing, since a lot of writes are done and you need to dissipate the heat quickly) and use it as the backup location, without repartitioning your OS disk, for example.
 
-> 📘 
-> 
+> 📘
+>
 > Do note that files are not stored encrypted, so you should really not do this with rented space ("cloud storage").
 
 To recover, simply get **all** the backup database files.
@@ -78,7 +78,7 @@ However, if instead you are just replicating the database on another storage dev
 ## `backup` Plugin And Remote NFS Mount
 
 > 📘 Who should do this:
-> 
+>
 > Casual users.
 
 You can find the full source for the `backup` plugin here:
@@ -101,8 +101,8 @@ It is recommended that you use a network-mounted filesystem for the backup desti
 
 For example, if you have a NAS you can access remotely.
 
-> 📘 
-> 
+> 📘
+>
 > Do note that files are not stored encrypted, so you should really not do this with rented space ("cloud storage").
 
 Alternately, you _could_ put it in another storage device (e.g. USB flash disk) in the same physical location.
@@ -119,7 +119,7 @@ However, if instead you are just replicating the database on another storage dev
 ## Filesystem Redundancy
 
 > 📘 Who should do this:
-> 
+>
 > Filesystem nerds, data hoarders, home labs, enterprise users.
 
 You can set up a RAID-1 with multiple storage devices, and point the `$LIGHTNINGDIR` to the RAID-1 setup. That way, failure of one storage device will still let you recover funds.
@@ -197,7 +197,7 @@ You may be interested in `raid1c3` and `raid1c4` modes if you have three or four
 ## PostgreSQL Cluster
 
 > 📘 Who should do this:
-> 
+>
 > Enterprise users, whales.
 
 `lightningd` may also be compiled with PostgreSQL support.
@@ -244,8 +244,8 @@ To set up a cluster for a brand new node, follow this (external) [guide by @gabr
 
 The above guide assumes you are setting up a new node from scratch. It is also specific to PostgreSQL 12, and setting up for other versions **will** have differences; read the PostgreSQL manuals linked above.
 
-> 🚧 
-> 
+> 🚧
+>
 > If you want to continue a node that started using an SQLITE3 database, note that we do not support this. You should set up a new PostgreSQL node, move funds from the SQLITE3 node to the PostgreSQL node, then shut down the SQLITE3 node permanently.
 
 There are also more ways to set up PostgreSQL replication.
@@ -254,8 +254,8 @@ In general, you should use [synchronous replication](https://www.postgresql.org/
 
 ## SQLite Litestream Replication
 
-> 🚧 
-> 
+> 🚧
+>
 > Previous versions of this document recommended this technique, but we no longer do so.
 > According to [issue 4857](https://github.com/ElementsProject/lightning/issues/4857), even with a 60-second timeout that we added in 0.10.2, this leads to constant crashing of `lightningd` in some situations. This section will be removed completely six months after 0.10.3. Consider using `--wallet=sqlite3://${main}:${backup}` above instead.
 
@@ -301,7 +301,7 @@ Treat this as a superior version of "Database File Backups" section below and pr
 ## Database File Backups
 
 > 📘 Who should do this:
-> 
+>
 > Those who already have at least one of the other backup methods, those who are #reckless.
 
 This is the least desirable backup strategy, as it _can_ lead to loss of all in-channel funds if you use it.

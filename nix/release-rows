@@ -22,4 +22,3 @@ arm64    pkgsCross.aarch64-multiplatform-musl.pkgsStatic  linux/arm64
 armhf    pkgsCrossRaspberryPi.pkgsStatic                  linux/arm/v7
 
 @nixpkgs b4fd65b198c599cbe814fcb9f42d25d021595ec9
-

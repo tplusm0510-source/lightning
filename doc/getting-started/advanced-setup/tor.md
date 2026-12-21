@@ -41,8 +41,8 @@ To provide the node with a .onion address you can:
 It is easy to create a single persistent Tor address and not announce a public IP. This is ideal for most setups where you have an ISP-provided router connecting your Internet to your local network and computer, as it does not require a stable public IP from your ISP (which might not give one to you for free), nor port forwarding (which can be hard to set up for random cheap router models). Tor provides NAT-traversal for free, so even if you or your ISP has a complex  
 network between you and the Internet, as long as you can use Tor you can be connected to.
 
-> 📘 
-> 
+> 📘
+>
 > Core Lightning also support IPv4/6 address discovery behind NAT routers.
 
 For this to work you need to forward the default TCP port 9735 to your node. In this case you don't need TOR to punch through your firewall. IP discovery is only active if no other addresses are announced. This usually has the benefit of quicker and more stable connections but does not  
@@ -267,8 +267,8 @@ There is an older method, called "autotor" instead of "statictor" which creates 
 | 4      | Not Announced | FIXED BY TOR            | Incoming [1]            |
 | 5      | Not Announced | FIXED BY CORE LIGHTNING | Incoming [1]            |
 
-> 📘 
-> 
+> 📘
+>
 > In all the "Incoming" use case, the node can also make "Outgoing" Tor  
 > connections (connect to a .onion address) by adding the `proxy=127.0.0.1:9050` option.
 
@@ -300,8 +300,8 @@ addr=externalIpAddress
 
 
 
-> 📘 
-> 
+> 📘
+>
 > If you are unsure which of the two is suitable for you, find your internal and external address and see if they match.
 
 In linux:

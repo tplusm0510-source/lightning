@@ -169,7 +169,7 @@ msgdata,hsmd_sign_invoice_reply,sig,secp256k1_ecdsa_recoverable_signature,
 msgtype,hsmd_preapprove_invoice,38
 msgdata,hsmd_preapprove_invoice,invstring,wirestring,
 
-# Result is true if approved, declined if false 
+# Result is true if approved, declined if false
 msgtype,hsmd_preapprove_invoice_reply,138
 msgdata,hsmd_preapprove_invoice_reply,approved,bool,
 
@@ -179,7 +179,7 @@ msgdata,hsmd_preapprove_keysend,destination,node_id,
 msgdata,hsmd_preapprove_keysend,payment_hash,sha256,
 msgdata,hsmd_preapprove_keysend,amount_msat,amount_msat,
 
-# Result is true if approved, declined if false 
+# Result is true if approved, declined if false
 msgtype,hsmd_preapprove_keysend_reply,139
 msgdata,hsmd_preapprove_keysend_reply,approved,bool,
 
@@ -188,7 +188,7 @@ msgtype,hsmd_preapprove_invoice_check,51
 msgdata,hsmd_preapprove_invoice_check,invstring,wirestring,
 msgdata,hsmd_preapprove_invoice_check,check_only,bool,
 
-# Result is true if approved, declined if false 
+# Result is true if approved, declined if false
 msgtype,hsmd_preapprove_invoice_check_reply,151
 msgdata,hsmd_preapprove_invoice_check_reply,approved,bool,
 
@@ -199,7 +199,7 @@ msgdata,hsmd_preapprove_keysend_check,payment_hash,sha256,
 msgdata,hsmd_preapprove_keysend_check,amount_msat,amount_msat,
 msgdata,hsmd_preapprove_keysend_check,check_only,bool,
 
-# Result is true if approved, declined if false 
+# Result is true if approved, declined if false
 msgtype,hsmd_preapprove_keysend_check_reply,152
 msgdata,hsmd_preapprove_keysend_check_reply,approved,bool,
 
@@ -222,7 +222,7 @@ msgdata,hsmd_sign_any_cannouncement_req,calen,u16,
 msgdata,hsmd_sign_any_cannouncement_req,ca,u8,calen
 msgdata,hsmd_sign_any_cannouncement_req,peerid,node_id,
 msgdata,hsmd_sign_any_cannouncement_req,channel_dbid,u64,
-			      
+
 msgtype,hsmd_sign_any_cannouncement_reply,104
 msgdata,hsmd_sign_any_cannouncement_reply,node_signature,secp256k1_ecdsa_signature,
 msgdata,hsmd_sign_any_cannouncement_reply,bitcoin_signature,secp256k1_ecdsa_signature,

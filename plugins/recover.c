@@ -290,4 +290,3 @@ int main(int argc, char *argv[])
 		    NULL, 0,  /* Notification topics we publish */
 		    NULL);
 }
-

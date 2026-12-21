@@ -134,7 +134,7 @@ msgdata,onchaind_notify_coin_mvt,mvt,chain_coin_mvt,
 msgtype,onchaind_notify_penalty_adj,5038
 msgdata,onchaind_notify_penalty_adj,amount,amount_msat,
 
-# We tell lightningd to create, sign and broadcast this tx: 
+# We tell lightningd to create, sign and broadcast this tx:
 msgtype,onchaind_spend_to_us,5040
 msgdata,onchaind_spend_to_us,outpoint,bitcoin_outpoint,
 msgdata,onchaind_spend_to_us,outpoint_amount,amount_sat,
@@ -144,7 +144,7 @@ msgdata,onchaind_spend_to_us,commit_num,u64,
 msgdata,onchaind_spend_to_us,wscript_len,u32,
 msgdata,onchaind_spend_to_us,wscript,u8,wscript_len
 
-# We tell lightningd to create, sign and broadcast this penalty tx: 
+# We tell lightningd to create, sign and broadcast this penalty tx:
 msgtype,onchaind_spend_penalty,5041
 msgdata,onchaind_spend_penalty,outpoint,bitcoin_outpoint,
 msgdata,onchaind_spend_penalty,outpoint_amount,amount_sat,
@@ -154,7 +154,7 @@ msgdata,onchaind_spend_penalty,stack_elem,u8,stack_elem_len
 msgdata,onchaind_spend_penalty,wscript_len,u32,
 msgdata,onchaind_spend_penalty,wscript,u8,wscript_len
 
-# We tell lightningd to create, sign and broadcast this htlc_success tx: 
+# We tell lightningd to create, sign and broadcast this htlc_success tx:
 msgtype,onchaind_spend_htlc_success,5042
 msgdata,onchaind_spend_htlc_success,outpoint,bitcoin_outpoint,
 msgdata,onchaind_spend_htlc_success,outpoint_amount,amount_sat,
@@ -168,7 +168,7 @@ msgdata,onchaind_spend_htlc_success,wscript,u8,wscript_len
 msgdata,onchaind_spend_htlc_success,htlc_wscript_len,u32,
 msgdata,onchaind_spend_htlc_success,htlc_wscript,u8,htlc_wscript_len
 
-# We tell lightningd to create, sign and broadcast this HTLC redepmtion: 
+# We tell lightningd to create, sign and broadcast this HTLC redepmtion:
 msgtype,onchaind_spend_fulfill,5043
 msgdata,onchaind_spend_fulfill,outpoint,bitcoin_outpoint,
 msgdata,onchaind_spend_fulfill,outpoint_amount,amount_sat,
@@ -178,7 +178,7 @@ msgdata,onchaind_spend_fulfill,preimage,preimage,
 msgdata,onchaind_spend_fulfill,wscript_len,u32,
 msgdata,onchaind_spend_fulfill,wscript,u8,wscript_len
 
-# We tell lightningd to create, sign and broadcast this htlc_timeout tx: 
+# We tell lightningd to create, sign and broadcast this htlc_timeout tx:
 msgtype,onchaind_spend_htlc_timeout,5044
 msgdata,onchaind_spend_htlc_timeout,outpoint,bitcoin_outpoint,
 msgdata,onchaind_spend_htlc_timeout,outpoint_amount,amount_sat,
@@ -193,7 +193,7 @@ msgdata,onchaind_spend_htlc_timeout,htlc_wscript_len,u32,
 msgdata,onchaind_spend_htlc_timeout,htlc_wscript,u8,htlc_wscript_len
 
 # We tell lightningd to create, sign and broadcast this tx to collect our
-# expired htlc in their unilateral close: 
+# expired htlc in their unilateral close:
 msgtype,onchaind_spend_htlc_expired,5045
 msgdata,onchaind_spend_htlc_expired,outpoint,bitcoin_outpoint,
 msgdata,onchaind_spend_htlc_expired,outpoint_amount,amount_sat,

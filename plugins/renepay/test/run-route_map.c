@@ -84,4 +84,3 @@ int main(int argc, char *argv[])
 	valgrind_ok1();
 	common_shutdown();
 }
-

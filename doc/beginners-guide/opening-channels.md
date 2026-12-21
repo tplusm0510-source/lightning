@@ -42,7 +42,7 @@ lightning-cli fundchannel <node_id> <amount_in_satoshis>
 
 
 
-This opens a connection and, on top of that connection, then opens a channel. 
+This opens a connection and, on top of that connection, then opens a channel.
 
 The funding transaction needs 3 confirmations in order for the channel to be usable, and 6 to be announced for others to use.
 
